@@ -1,0 +1,12 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.4
+redis==5.2.1
+rq==2.1.0
+oss2==2.19.1
+aliyun-python-sdk-core==2.16.0
+aliyun-python-sdk-sts==3.1.2
+rasterio==1.4.3
+numpy==2.2.5
+pandas==2.2.3
+python-multipart==0.0.20
